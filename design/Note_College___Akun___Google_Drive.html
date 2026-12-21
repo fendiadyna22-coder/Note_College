@@ -1,0 +1,325 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note College — Akun &amp; Google Drive</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="53efbc3d4c20839a===../../design-systems/note-college/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2B2F3A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F232C',
+        'light-on-primary-container': '#E5E7EB',
+        'light-secondary': '#3B5998',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDE5F4',
+        'light-on-secondary-container': '#23272F',
+        'light-background': '#DCE2EC',
+        'light-on-background': '#23272F',
+        'light-surface': '#E6EBF2',
+        'light-surface-container-lowest': '#E6EBF2',
+        'light-surface-container-low': '#EDF1F7',
+        'light-surface-container': '#D8DFE9',
+        'light-on-surface': '#23272F',
+        'light-on-surface-variant': '#555C68',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D8E3',
+        'dark-primary': '#F2F3F6',
+        'dark-on-primary': '#17191F',
+        'dark-primary-container': '#2F323A',
+        'dark-on-primary-container': '#F2F3F6',
+        'dark-secondary': '#93B4FF',
+        'dark-on-secondary': '#0E1015',
+        'dark-secondary-container': '#222735',
+        'dark-on-secondary-container': '#F2F3F6',
+        'dark-background': '#0E1015',
+        'dark-on-background': '#F2F3F6',
+        'dark-surface': '#17191F',
+        'dark-surface-container-lowest': '#17191F',
+        'dark-surface-container-low': '#222735',
+        'dark-surface-container': '#2F323A',
+        'dark-on-surface': '#F2F3F6',
+        'dark-on-surface-variant': '#A0A6B2',
+        'dark-outline': '#8B909B',
+        'dark-outline-variant': '#2A2D36',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '20px',
+        'md': '24px',
+        'lg': '30px',
+        'xl': '40px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['21px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .neu-raised { background: #E6EBF2; box-shadow: 7px 7px 14px #C5CCD6, -7px -7px 14px #FFFFFF; }
+    .neu-raised-sm { background: #E6EBF2; box-shadow: 4px 4px 8px #C5CCD6, -4px -4px 8px #FFFFFF; }
+    .neu-inset { background: #E1E7F0; box-shadow: inset 4px 4px 8px #C5CCD6, inset -4px -4px 8px #FFFFFF; }
+    .neu-dark { box-shadow: 7px 7px 14px #C0C7D2, -6px -6px 12px #FFFFFF; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-10">
+
+    <!-- Top App Bar: Note College -->
+    <header class="px-page-margin pt-10 pb-gutter-sm flex items-start justify-between">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../note-college-home/NoteCollegeHome.html" aria-label="Kembali ke Beranda" class="neu-raised-sm w-8 h-8 rounded-full grid place-items-center text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Note College</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Akun &amp; Drive</h1>
+      </div>
+      <a href="../note-college-settings/NoteCollegeSettings.html" aria-label="Buka Pengaturan" class="neu-raised-sm w-10 h-10 rounded-full grid place-items-center text-light-on-surface">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">settings</span>
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Student Profile Card -->
+      <section class="neu-raised rounded-lg p-gutter-lg flex items-center gap-gutter-md">
+        <div class="neu-inset w-14 h-14 rounded-full grid place-items-center shrink-0 text-light-on-secondary-container font-headline text-headline-md">
+          <span data-design-text-token="headline-md">MA</span>
+        </div>
+        <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Marimar</h2>
+            <span class="neu-raised-sm px-2 py-0.5 rounded-full font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Aktif</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant break-all" data-design-text-token="body-md">marimar.kuliah@gmail.com</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Semester 5 · Teknik Informatika</p>
+        </div>
+      </section>
+
+      <!-- Google Drive Connection Card (Dark Charcoal Focal Card) -->
+      <section class="neu-dark rounded-lg p-gutter-lg bg-light-primary text-light-on-primary flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-light-surface text-light-on-surface grid place-items-center shrink-0">
+              <span id="drive-status-icon" class="material-symbols-outlined text-headline-md" aria-hidden="true">add_to_drive</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-lg text-light-on-primary" data-design-text-token="title-lg">Google Drive</span>
+              <span id="drive-folder-label" class="font-body text-body-sm text-light-on-primary/80" data-design-text-token="body-sm">Drive Saya / Note College</span>
+            </div>
+          </div>
+          <span id="drive-badge" class="px-2.5 py-1 rounded-full bg-light-on-primary/15 text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">
+            Terhubung
+          </span>
+        </div>
+
+        <!-- Storage Usage Bar -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between font-body text-body-sm text-light-on-primary/80 tabular-nums">
+            <span data-design-text-token="body-sm">Penyimpanan cadangan</span>
+            <span data-design-text-token="body-sm">142 MB / 15 GB</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-light-on-primary/15 overflow-hidden">
+            <div class="h-full w-[18%] rounded-full bg-light-secondary-container"></div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-on-primary/80" data-design-text-token="label-sm">Sinkronisasi terakhir</span>
+            <span id="last-sync-time" class="font-body text-body-md text-light-on-primary tabular-nums" data-design-text-token="body-md">Hari ini, 07:05 WIB</span>
+          </div>
+          <button id="sync-now-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-sm bg-light-surface text-light-on-surface font-label text-label-md inline-flex items-center gap-1.5 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">sync</span>
+            <span id="sync-now-label" data-design-text-token="label-md">Sinkronkan</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Offline Queue & Auto Backup Status -->
+      <section class="neu-raised rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="neu-raised-sm w-9 h-9 rounded-full grid place-items-center text-light-secondary shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cloud_upload</span>
+            </span>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cadangan Offline Otomatis</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Unggah tugas saat jaringan tersedia</span>
+            </div>
+          </div>
+          <button id="auto-backup-toggle" type="button" role="switch" aria-checked="true" aria-label="Aktifkan cadangan otomatis ke Google Drive" class="neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-end transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-primary block"></span>
+          </button>
+        </div>
+
+        <div class="neu-inset rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Antrean offline tersinkron</span>
+          <span id="offline-queue-count" class="font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">18 / 18 tugas</span>
+        </div>
+      </section>
+
+      <!-- Navigation to Settings -->
+      <a href="../note-college-settings/NoteCollegeSettings.html" class="neu-raised-sm rounded-md p-gutter-lg flex items-center justify-between text-light-on-surface">
+        <div class="flex items-center gap-gutter-md">
+          <span class="neu-inset w-10 h-10 rounded-full grid place-items-center text-light-on-surface shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">tune</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pengaturan Aplikasi</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Alarm pengingat, mode offline &amp; Wi-Fi</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-headline-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </a>
+
+      <!-- Disconnect Google Drive Action -->
+      <button id="toggle-drive-btn" type="button" class="neu-raised-sm w-full py-gutter-md rounded-md font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">
+        <span id="toggle-drive-label" data-design-text-token="label-lg">Putuskan Koneksi Google Drive</span>
+      </button>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'note_college_drive_state';
+      var connected = true;
+      var autoBackup = true;
+
+      var badge = document.getElementById('drive-badge');
+      var syncBtn = document.getElementById('sync-now-btn');
+      var syncLabel = document.getElementById('sync-now-label');
+      var lastSyncEl = document.getElementById('last-sync-time');
+      var toggleDriveBtn = document.getElementById('toggle-drive-btn');
+      var toggleDriveLabel = document.getElementById('toggle-drive-label');
+      var autoBackupBtn = document.getElementById('auto-backup-toggle');
+      var queueCount = document.getElementById('offline-queue-count');
+
+      function loadState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (typeof parsed.connected === 'boolean') connected = parsed.connected;
+            if (typeof parsed.autoBackup === 'boolean') autoBackup = parsed.autoBackup;
+          }
+        } catch (e) {}
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ connected: connected, autoBackup: autoBackup }));
+        } catch (e) {}
+      }
+
+      function render() {
+        badge.textContent = connected ? 'Terhubung' : 'Terputus';
+        toggleDriveLabel.textContent = connected ? 'Putuskan Koneksi Google Drive' : 'Hubungkan ke Google Drive';
+        queueCount.textContent = connected ? '18 / 18 tugas' : '3 tugas lokal tertunda';
+
+        autoBackupBtn.setAttribute('aria-checked', String(autoBackup));
+        autoBackupBtn.classList.toggle('justify-end', autoBackup);
+        autoBackupBtn.classList.toggle('justify-start', !autoBackup);
+        var thumb = autoBackupBtn.querySelector('span');
+        if (thumb) {
+          thumb.classList.toggle('bg-light-primary', autoBackup);
+          thumb.classList.toggle('bg-light-outline', !autoBackup);
+        }
+      }
+
+      if (syncBtn) {
+        syncBtn.addEventListener('click', function () {
+          if (!connected) {
+            connected = true;
+            saveState();
+          }
+          syncLabel.textContent = 'Menyinkronkan...';
+          setTimeout(function () {
+            var now = new Date();
+            var hh = String(now.getHours()).padStart(2, '0');
+            var mm = String(now.getMinutes()).padStart(2, '0');
+            lastSyncEl.textContent = 'Baru saja, ' + hh + ':' + mm + ' WIB';
+            syncLabel.textContent = 'Tersinkron';
+            render();
+            setTimeout(function () {
+              syncLabel.textContent = 'Sinkronkan';
+            }, 1500);
+          }, 400);
+        });
+      }
+
+      if (toggleDriveBtn) {
+        toggleDriveBtn.addEventListener('click', function () {
+          connected = !connected;
+          saveState();
+          render();
+        });
+      }
+
+      if (autoBackupBtn) {
+        autoBackupBtn.addEventListener('click', function () {
+          autoBackup = !autoBackup;
+          saveState();
+          render();
+        });
+      }
+
+      loadState();
+      render();
+    })();
+  </script>
+
+
+</body></html>

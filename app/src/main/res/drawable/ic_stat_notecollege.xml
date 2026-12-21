@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Graduation cap + open book monochrome status-bar icon -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,2L3,6.5L12,11L19.5,7.25V12H21V6.5L12,2ZM7,10.2V13.2C7,14.8 9.2,16 12,16C14.8,16 17,14.8 17,13.2V10.2L12,12.7L7,10.2ZM4,14.5C3.45,14.5 3,14.95 3,15.5V20C3,20.55 3.45,21 4,21H10.5C11.2,21 11.75,21.35 12,21.8C12.25,21.35 12.8,21 13.5,21H20C20.55,21 21,20.55 21,20V15.5C21,14.95 20.55,14.5 20,14.5H18V16.2H19.2V19.3H13.5C12.9,19.3 12.4,19.5 12,19.85C11.6,19.5 11.1,19.3 10.5,19.3H4.8V16.2H6V14.5H4Z" />
+</vector>

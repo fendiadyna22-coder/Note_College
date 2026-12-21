@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Note College</string>
+    <string name="brand_name">Note College</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_tasks">Tugas</string>
+    <string name="nav_schedule">Jadwal</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_account">Buka Akun dan Google Drive</string>
+    <string name="cd_add_reminder">Tambah Pengingat Tugas</string>
+    <string name="cd_settings">Buka Pengaturan</string>
+    <string name="widget_today_label">Tenggat Hari Ini</string>
+    <string name="widget_today_description">Menampilkan daftar tenggat tugas dan pengingat Note College pada hari ini.</string>
+    <string name="oauth_web_client_id">455478769238-du9honj32aeifbpnbufac2lf2adl9052.apps.googleusercontent.com</string>
+</resources>

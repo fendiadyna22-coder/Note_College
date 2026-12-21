@@ -1,0 +1,413 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note College — Pengaturan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="53efbc3d4c20839a===../../design-systems/note-college/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2B2F3A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F232C',
+        'light-on-primary-container': '#E5E7EB',
+        'light-secondary': '#3B5998',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDE5F4',
+        'light-on-secondary-container': '#23272F',
+        'light-background': '#DCE2EC',
+        'light-on-background': '#23272F',
+        'light-surface': '#E6EBF2',
+        'light-surface-container-lowest': '#E6EBF2',
+        'light-surface-container-low': '#EDF1F7',
+        'light-surface-container': '#D8DFE9',
+        'light-on-surface': '#23272F',
+        'light-on-surface-variant': '#555C68',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D8E3',
+        'dark-primary': '#F2F3F6',
+        'dark-on-primary': '#17191F',
+        'dark-primary-container': '#2F323A',
+        'dark-on-primary-container': '#F2F3F6',
+        'dark-secondary': '#93B4FF',
+        'dark-on-secondary': '#0E1015',
+        'dark-secondary-container': '#222735',
+        'dark-on-secondary-container': '#F2F3F6',
+        'dark-background': '#0E1015',
+        'dark-on-background': '#F2F3F6',
+        'dark-surface': '#17191F',
+        'dark-surface-container-lowest': '#17191F',
+        'dark-surface-container-low': '#222735',
+        'dark-surface-container': '#2F323A',
+        'dark-on-surface': '#F2F3F6',
+        'dark-on-surface-variant': '#A0A6B2',
+        'dark-outline': '#8B909B',
+        'dark-outline-variant': '#2A2D36',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '20px',
+        'md': '24px',
+        'lg': '30px',
+        'xl': '40px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['21px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .neu-raised { background: #E6EBF2; box-shadow: 7px 7px 14px #C5CCD6, -7px -7px 14px #FFFFFF; }
+    .neu-raised-sm { background: #E6EBF2; box-shadow: 4px 4px 8px #C5CCD6, -4px -4px 8px #FFFFFF; }
+    .neu-inset { background: #E1E7F0; box-shadow: inset 4px 4px 8px #C5CCD6, inset -4px -4px 8px #FFFFFF; }
+    .neu-dark { box-shadow: 7px 7px 14px #C0C7D2, -6px -6px 12px #FFFFFF; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-10">
+
+    <!-- Top App Bar: Note College -->
+    <header class="px-page-margin pt-10 pb-gutter-sm flex items-start justify-between">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../note-college-account/NoteCollegeAccount.html" aria-label="Kembali ke Akun" class="neu-raised-sm w-8 h-8 rounded-full grid place-items-center text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Note College</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Pengaturan</h1>
+      </div>
+      <a href="../note-college-account/NoteCollegeAccount.html" class="neu-raised-sm w-10 h-10 rounded-full flex items-center justify-center text-light-on-secondary-container font-label text-label-md" aria-label="Buka Akun dan Google Drive">
+        MA
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Section 1: Pengingat & Alarm -->
+      <section class="neu-raised rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="neu-inset w-8 h-8 rounded-full grid place-items-center text-light-secondary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications_active</span>
+          </span>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Pengingat &amp; Alarm</h2>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Notifikasi Tenggat</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tetap aktif meski tanpa internet</span>
+          </div>
+          <button type="button" role="switch" aria-checked="true" aria-label="Aktifkan notifikasi tenggat" data-setting="notif" class="setting-toggle neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-end transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-primary block"></span>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Getar &amp; Nada Alarm</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bunyikan alarm saat tenggat dekat</span>
+          </div>
+          <button type="button" role="switch" aria-checked="true" aria-label="Aktifkan getar dan nada alarm" data-setting="alarm" class="setting-toggle neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-end transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-primary block"></span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Waktu pengingat awal</span>
+          <div class="grid grid-cols-3 gap-gutter-sm" role="group" aria-label="Pilih waktu pengingat awal">
+            <button type="button" aria-pressed="false" data-lead="15m" class="lead-chip neu-raised-sm py-gutter-sm rounded-sm font-label text-label-md text-light-on-surface tabular-nums transition-colors duration-state-change">
+              15 mnt
+            </button>
+            <button type="button" aria-pressed="true" data-lead="30m" class="lead-chip neu-dark py-gutter-sm rounded-sm bg-light-primary text-light-on-primary font-label text-label-md tabular-nums transition-colors duration-state-change">
+              30 mnt
+            </button>
+            <button type="button" aria-pressed="false" data-lead="1h" class="lead-chip neu-raised-sm py-gutter-sm rounded-sm font-label text-label-md text-light-on-surface tabular-nums transition-colors duration-state-change">
+              1 jam
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Mode Offline & Sinkronisasi -->
+      <section class="neu-raised rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="neu-inset w-8 h-8 rounded-full grid place-items-center text-light-secondary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cloud_off</span>
+          </span>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mode Offline &amp; Data</h2>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Simpan Cache Offline</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Akses catatan &amp; jadwal tanpa kuota</span>
+          </div>
+          <button type="button" role="switch" aria-checked="true" aria-label="Aktifkan cache offline" data-setting="offlineCache" class="setting-toggle neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-end transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-primary block"></span>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sinkron Hanya via Wi-Fi</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hemat data seluler saat unggah</span>
+          </div>
+          <button type="button" role="switch" aria-checked="false" aria-label="Sinkronisasi hanya via Wi-Fi" data-setting="wifiOnly" class="setting-toggle neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-start transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-outline block"></span>
+          </button>
+        </div>
+
+        <div class="neu-inset rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between">
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Penyimpanan lokal</span>
+          <span id="cache-size-label" class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">12,4 MB · 18 tugas</span>
+        </div>
+      </section>
+
+      <!-- Section 3: Integrasi Google Drive -->
+      <section class="neu-raised rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="neu-inset w-8 h-8 rounded-full grid place-items-center text-light-secondary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_to_drive</span>
+          </span>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Integrasi Google Drive</h2>
+        </div>
+
+        <a href="../note-college-account/NoteCollegeAccount.html" class="neu-raised-sm rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between text-light-on-surface">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">marimar.kuliah@gmail.com</span>
+            <span class="font-body text-body-sm text-light-secondary" data-design-text-token="body-sm">Terhubung ke Google Drive</span>
+          </div>
+          <span class="material-symbols-outlined text-headline-md text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cadangkan Lampiran</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Simpan PDF &amp; foto catatan ke Drive</span>
+          </div>
+          <button type="button" role="switch" aria-checked="true" aria-label="Cadangkan lampiran ke Google Drive" data-setting="backupMedia" class="setting-toggle neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-end transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-primary block"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 4: Otorisasi Google Kalender -->
+      <section class="neu-raised rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="neu-inset w-8 h-8 rounded-full grid place-items-center text-light-secondary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calendar_month</span>
+          </span>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Google Kalender</h2>
+        </div>
+
+        <div class="neu-inset rounded-sm px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col min-w-0">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Otorisasi Akun</span>
+            <span id="gcal-status-text" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Belum diotorisasi</span>
+          </div>
+          <button id="gcal-auth-btn" type="button" aria-pressed="false" class="neu-dark px-gutter-md py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm shrink-0 transition-colors duration-state-change">
+            <span id="gcal-auth-label" data-design-text-token="label-sm">Izinkan</span>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sinkronkan Tenggat</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tambahkan jadwal tugas ke Kalender</span>
+          </div>
+          <button type="button" role="switch" aria-checked="false" aria-label="Sinkronkan tenggat ke Google Kalender" data-setting="syncCalendar" class="setting-toggle neu-inset w-12 h-7 rounded-full p-1 flex items-center justify-start transition-colors duration-state-change shrink-0">
+            <span class="w-5 h-5 rounded-full bg-light-outline block"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Footer: App Version & Cache Action -->
+      <div class="flex flex-col items-center gap-gutter-sm pt-gutter-xs">
+        <button id="clear-cache-btn" type="button" class="neu-raised-sm px-gutter-lg py-gutter-sm rounded-full font-label text-label-md text-light-on-surface-variant transition-colors duration-state-change">
+          <span id="clear-cache-label" data-design-text-token="label-md">Bersihkan Cache Sementara</span>
+        </button>
+        <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+          Note College v2.4 · Android Material 3
+        </p>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'note_college_settings_v1';
+      var state = {
+        notif: true,
+        alarm: true,
+        offlineCache: true,
+        wifiOnly: false,
+        backupMedia: true,
+        syncCalendar: false,
+        gcalAuthorized: false,
+        leadTime: '30m'
+      };
+
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          Object.keys(state).forEach(function (k) {
+            if (parsed[k] !== undefined) state[k] = parsed[k];
+          });
+        }
+      } catch (e) {}
+
+      function persist() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      var toggles = document.querySelectorAll('.setting-toggle');
+      function renderToggles() {
+        toggles.forEach(function (btn) {
+          var key = btn.getAttribute('data-setting');
+          var on = !!state[key];
+          btn.setAttribute('aria-checked', String(on));
+          btn.classList.toggle('justify-end', on);
+          btn.classList.toggle('justify-start', !on);
+          var thumb = btn.querySelector('span');
+          if (thumb) {
+            thumb.classList.toggle('bg-light-primary', on);
+            thumb.classList.toggle('bg-light-outline', !on);
+          }
+        });
+      }
+
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-setting');
+          state[key] = !state[key];
+          persist();
+          renderToggles();
+        });
+      });
+
+      var leadChips = document.querySelectorAll('.lead-chip');
+      function renderLeadChips() {
+        leadChips.forEach(function (chip) {
+          var active = chip.getAttribute('data-lead') === state.leadTime;
+          chip.setAttribute('aria-pressed', String(active));
+          chip.classList.toggle('neu-dark', active);
+          chip.classList.toggle('bg-light-primary', active);
+          chip.classList.toggle('text-light-on-primary', active);
+          chip.classList.toggle('neu-raised-sm', !active);
+          chip.classList.toggle('text-light-on-surface', !active);
+        });
+      }
+
+      leadChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          state.leadTime = chip.getAttribute('data-lead');
+          persist();
+          renderLeadChips();
+        });
+      });
+
+      var clearBtn = document.getElementById('clear-cache-btn');
+      var clearLabel = document.getElementById('clear-cache-label');
+      var cacheSizeEl = document.getElementById('cache-size-label');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          cacheSizeEl.textContent = '2,1 MB · 18 tugas';
+          clearLabel.textContent = 'Cache dibersihkan';
+          setTimeout(function () {
+            clearLabel.textContent = 'Bersihkan Cache Sementara';
+          }, 1800);
+        });
+      }
+
+      var gcalAuthBtn = document.getElementById('gcal-auth-btn');
+      var gcalAuthLabel = document.getElementById('gcal-auth-label');
+      var gcalStatusText = document.getElementById('gcal-status-text');
+      function renderGcalAuth() {
+        if (!gcalAuthBtn) return;
+        var auth = !!state.gcalAuthorized;
+        gcalAuthBtn.setAttribute('aria-pressed', String(auth));
+        gcalAuthBtn.classList.toggle('neu-dark', !auth);
+        gcalAuthBtn.classList.toggle('bg-light-primary', !auth);
+        gcalAuthBtn.classList.toggle('text-light-on-primary', !auth);
+        gcalAuthBtn.classList.toggle('neu-raised-sm', auth);
+        gcalAuthBtn.classList.toggle('text-light-on-surface-variant', auth);
+        if (gcalAuthLabel) gcalAuthLabel.textContent = auth ? 'Cabut' : 'Izinkan';
+        if (gcalStatusText) {
+          gcalStatusText.textContent = auth ? 'Diotorisasi · marimar.kuliah@gmail.com' : 'Belum diotorisasi';
+          gcalStatusText.classList.toggle('text-light-secondary', auth);
+          gcalStatusText.classList.toggle('text-light-on-surface-variant', !auth);
+        }
+      }
+      if (gcalAuthBtn) {
+        gcalAuthBtn.addEventListener('click', function () {
+          state.gcalAuthorized = !state.gcalAuthorized;
+          if (state.gcalAuthorized) {
+            state.syncCalendar = true;
+          }
+          persist();
+          renderGcalAuth();
+          renderToggles();
+        });
+      }
+
+      renderToggles();
+      renderLeadChips();
+      renderGcalAuth();
+    })();
+  </script>
+
+
+</body></html>

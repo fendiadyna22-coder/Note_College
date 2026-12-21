@@ -1,0 +1,550 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note College — Today</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="53efbc3d4c20839a===../../design-systems/note-college/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2B2F3A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F232C',
+        'light-on-primary-container': '#E5E7EB',
+        'light-secondary': '#3B5998',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDE5F4',
+        'light-on-secondary-container': '#23272F',
+        'light-background': '#DCE2EC',
+        'light-on-background': '#23272F',
+        'light-surface': '#E6EBF2',
+        'light-surface-container-lowest': '#E6EBF2',
+        'light-surface-container-low': '#EDF1F7',
+        'light-surface-container': '#D8DFE9',
+        'light-on-surface': '#23272F',
+        'light-on-surface-variant': '#555C68',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D8E3',
+        'dark-primary': '#F2F3F6',
+        'dark-on-primary': '#17191F',
+        'dark-primary-container': '#2F323A',
+        'dark-on-primary-container': '#F2F3F6',
+        'dark-secondary': '#93B4FF',
+        'dark-on-secondary': '#0E1015',
+        'dark-secondary-container': '#222735',
+        'dark-on-secondary-container': '#F2F3F6',
+        'dark-background': '#0E1015',
+        'dark-on-background': '#F2F3F6',
+        'dark-surface': '#17191F',
+        'dark-surface-container-lowest': '#17191F',
+        'dark-surface-container-low': '#222735',
+        'dark-surface-container': '#2F323A',
+        'dark-on-surface': '#F2F3F6',
+        'dark-on-surface-variant': '#A0A6B2',
+        'dark-outline': '#8B909B',
+        'dark-outline-variant': '#2A2D36',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '20px',
+        'md': '24px',
+        'lg': '30px',
+        'xl': '40px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['21px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .soft-shadow { box-shadow: 7px 7px 14px #C5CCD6, -7px -7px 14px #FFFFFF; }
+    .day-shadow { box-shadow: 6px 6px 12px #C0C7D2, -5px -5px 10px #FFFFFF; }
+    .neu-raised { background: #E6EBF2; box-shadow: 7px 7px 14px #C5CCD6, -7px -7px 14px #FFFFFF; }
+    .neu-raised-sm { background: #E6EBF2; box-shadow: 4px 4px 8px #C5CCD6, -4px -4px 8px #FFFFFF; }
+    .neu-inset { background: #E1E7F0; box-shadow: inset 4px 4px 8px #C5CCD6, inset -4px -4px 8px #FFFFFF; }
+    .neu-dark { box-shadow: 7px 7px 14px #C0C7D2, -6px -6px 12px #FFFFFF; }
+    .glass-fab-blue {
+      background: linear-gradient(135deg, rgba(43, 47, 58, 0.95) 0%, rgba(31, 35, 44, 0.92) 52%, rgba(59, 89, 152, 0.90) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      box-shadow: inset 0 1.5px 2px rgba(255, 255, 255, 0.42), inset 0 -2px 4px rgba(15, 18, 24, 0.35), 0 10px 24px rgba(31, 35, 44, 0.28);
+    }
+    .glass-dock {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.76) 0%, rgba(237, 241, 247, 0.58) 55%, rgba(221, 229, 244, 0.68) 100%);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.88);
+      box-shadow: inset 0 1.5px 1px rgba(255, 255, 255, 0.95), 0 16px 36px rgba(31, 35, 44, 0.16), 0 4px 12px rgba(59, 89, 152, 0.10);
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-28">
+
+    <!-- App Header: Note College -->
+    <header class="px-page-margin pt-10 pb-gutter-sm flex items-start justify-between">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Note College</span>
+        <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">18 Desember 2026</span>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Jadwal Tugas</h1>
+      </div>
+      <a href="../note-college-account/NoteCollegeAccount.html" class="neu-raised-sm w-10 h-10 rounded-full flex items-center justify-center text-light-on-secondary-container font-label text-label-md" aria-label="Buka Akun dan Google Drive">
+        MA
+      </a>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-lg">
+
+      <!-- View Switcher: Tahun / Bulan / Minggu / Harian -->
+      <section class="px-page-margin pt-gutter-sm" aria-label="Pilih tampilan jadwal">
+        <div id="schedule-tabs" class="neu-inset grid grid-cols-4 gap-1.5 p-1.5 rounded-full">
+          <a href="../note-college-schedule-year/NoteCollegeScheduleYear.html" class="py-2 rounded-full font-label text-label-sm text-center text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            Tahun
+          </a>
+          <a href="../note-college-schedule-month/NoteCollegeScheduleMonth.html" class="py-2 rounded-full font-label text-label-sm text-center text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            Bulan
+          </a>
+          <a href="../note-college-schedule-week/NoteCollegeScheduleWeek.html" class="py-2 rounded-full font-label text-label-sm text-center text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+            Minggu
+          </a>
+          <a href="../note-college-today/NoteCollegeToday.html" aria-current="page" class="neu-dark py-2 rounded-full font-label text-label-sm text-center bg-light-primary text-light-on-primary transition-colors duration-state-change">
+            Harian
+          </a>
+        </div>
+      </section>
+
+      <!-- VIEW 1: Harian (Default) -->
+      <div id="view-day" class="flex flex-col gap-section">
+        <!-- 7-Day Week Strip -->
+        <section class="px-gutter-lg">
+          <div id="week-strip" class="grid grid-cols-7 gap-gutter-sm">
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=14" class="day-pill neu-raised-sm flex flex-col items-center gap-1 py-2.5 rounded text-light-on-surface-variant">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">14</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">S</span>
+            </a>
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=15" class="day-pill neu-raised-sm flex flex-col items-center gap-1 py-2.5 rounded text-light-on-surface-variant">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">15</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">S</span>
+            </a>
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=16" class="day-pill neu-raised-sm flex flex-col items-center gap-1 py-2.5 rounded text-light-on-surface-variant">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">16</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">R</span>
+            </a>
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=17" class="day-pill neu-raised-sm flex flex-col items-center gap-1 py-2.5 rounded text-light-on-surface-variant">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">17</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">K</span>
+            </a>
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=18" aria-current="date" class="day-pill day-shadow flex flex-col items-center gap-1 py-2.5 rounded bg-light-primary text-light-on-primary">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">18</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">J</span>
+            </a>
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=19" class="day-pill neu-raised-sm flex flex-col items-center gap-1 py-2.5 rounded text-light-on-surface-variant">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">19</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">S</span>
+            </a>
+            <a href="../note-college-day-detail/NoteCollegeDayDetail.html?date=20" class="day-pill neu-raised-sm flex flex-col items-center gap-1 py-2.5 rounded text-light-on-surface-variant">
+              <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">20</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">M</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Vertical Task Reminder Timeline Rail -->
+        <section class="px-page-margin">
+          <div class="relative pl-8 border-l-2 border-light-primary flex flex-col gap-gutter-xl">
+
+            <!-- Active / Urgent Deadline Card -->
+            <article class="neu-dark relative bg-light-primary text-light-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="absolute -left-[41px] top-5 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface"></span>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-primary" data-design-text-token="title-lg">Tugas CS 204</h2>
+                <span class="font-label text-label-sm text-light-on-primary/80 tabular-nums" data-design-text-token="label-sm">14.00 WIB</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-primary/80 text-pretty max-w-[210px]" data-design-text-token="body-sm">
+                Pengingat otomatis 30 menit sebelum tenggat
+              </p>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <div class="flex -space-x-2">
+                  <span class="w-7 h-7 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-primary grid place-items-center font-label text-label-sm">MA</span>
+                  <span class="w-7 h-7 rounded-full bg-light-surface text-light-on-surface border-2 border-light-primary grid place-items-center font-label text-label-sm">RN</span>
+                  <span class="w-7 h-7 rounded-full bg-light-surface-container text-light-on-surface border-2 border-light-primary grid place-items-center font-label text-label-sm">DW</span>
+                </div>
+                <button id="lab-check-btn" type="button" aria-label="Tandai tugas CS 204 selesai" aria-pressed="false" class="w-8 h-8 rounded-sm bg-light-on-primary/20 text-light-on-primary border border-light-on-primary/40 grid place-items-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Upcoming Timeline Item 1 -->
+            <div class="relative flex flex-col gap-gutter-xs">
+              <span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-light-surface border-2 border-light-primary"></span>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Laporan BIO 112</h2>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">16.30 WIB</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Finalisasi tabel pengamatan (tersedia offline)
+              </p>
+            </div>
+
+            <!-- Upcoming Timeline Item 2 -->
+            <div class="relative flex flex-col gap-gutter-xs">
+              <span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-light-surface border-2 border-light-primary"></span>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Diskusi HIS 210</h2>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">19.00 WIB</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Siapkan poin ringkasan untuk seminar besok
+              </p>
+            </div>
+
+            <!-- Upcoming Timeline Item 3 -->
+            <div class="relative flex flex-col gap-gutter-xs">
+              <span class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-light-surface border-2 border-light-primary"></span>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sinkronisasi Cloud</h2>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">21.00 WIB</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Cadangkan semua pengingat tugas ke akun kampus
+              </p>
+            </div>
+
+          </div>
+        </section>
+      </div>
+
+      <!-- VIEW 2: Minggu -->
+      <div id="view-week" hidden class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">14 – 20 Des 2026</h2>
+          <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">5 pengingat</span>
+        </div>
+
+        <article class="neu-dark bg-light-primary text-light-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-primary/80 tabular-nums">Jumat, 18 Des</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-on-primary/15 font-label text-label-sm text-light-on-primary">Hari ini</span>
+          </div>
+          <h3 class="font-title text-title-lg text-light-on-primary">Tugas CS 204 &amp; Laporan BIO 112</h3>
+          <p class="font-body text-body-sm text-light-on-primary/80 tabular-nums">14.00 WIB · 16.30 WIB · Alarm offline aktif</p>
+        </article>
+
+        <article class="neu-raised text-light-on-surface rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Sabtu, 19 Des</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">09.00 WIB</span>
+          </div>
+          <h3 class="font-title text-title-lg text-light-on-surface">Ringkas Laporan Praktikum BIO 112</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Tersimpan lokal untuk akses tanpa internet</p>
+        </article>
+
+        <article class="neu-raised text-light-on-surface rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Minggu, 20 Des</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">17.00 WIB</span>
+          </div>
+          <h3 class="font-title text-title-lg text-light-on-surface">Presentasi &amp; Esai HIS 210</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Pengingat otomatis 1 jam sebelum kumpul</p>
+        </article>
+      </div>
+
+      <!-- VIEW 3: Bulan -->
+      <div id="view-month" hidden class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Desember 2026</h2>
+          <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">12 tugas</span>
+        </div>
+
+        <div class="neu-raised rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="grid grid-cols-7 text-center font-label text-label-sm text-light-on-surface-variant">
+            <span>S</span><span>S</span><span>R</span><span>K</span><span>J</span><span>S</span><span>M</span>
+          </div>
+          <div id="month-grid" class="grid grid-cols-7 gap-1 text-center font-label text-label-sm tabular-nums">
+            <span></span>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">1</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">2</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">3</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">4</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">5</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface-variant">6</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">7</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">8</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">9</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">10</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">11</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">12</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface-variant">13</button>
+            <button type="button" class="month-day neu-raised-sm py-2 rounded-sm text-light-secondary">14</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">15</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">16</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">17</button>
+            <button type="button" aria-pressed="true" class="month-day neu-dark py-2 rounded-sm bg-light-primary text-light-on-primary">18</button>
+            <button type="button" class="month-day neu-raised-sm py-2 rounded-sm text-light-secondary">19</button>
+            <button type="button" class="month-day neu-raised-sm py-2 rounded-sm text-light-secondary">20</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">21</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">22</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">23</button>
+            <button type="button" class="month-day neu-raised-sm py-2 rounded-sm text-light-secondary">24</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">25</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">26</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface-variant">27</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">28</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">29</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">30</button>
+            <button type="button" class="month-day py-2 rounded-sm text-light-on-surface">31</button>
+          </div>
+        </div>
+
+        <div class="neu-raised rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-title text-title-md text-light-on-surface">18 Des · 2 Tenggat Aktif</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Tugas CS 204 (14:00) &amp; Laporan BIO 112 (16:30)</span>
+          </div>
+          <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">notifications_active</span>
+        </div>
+      </div>
+
+      <!-- VIEW 4: Tahun -->
+      <div id="view-year" hidden class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Tahun 2026</h2>
+          <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Semester Ganjil</span>
+        </div>
+
+        <div id="year-grid" class="grid grid-cols-3 gap-gutter-md">
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Jan</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">4 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Feb</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">6 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Mar</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">5 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Apr</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">3 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Mei</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">8 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Jun</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">2 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Jul</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">0 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Agu</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">5 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Sep</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">9 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Okt</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">11 tugas</span>
+          </button>
+          <button type="button" class="year-month neu-raised-sm p-gutter-md rounded-md text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Nov</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">10 tugas</span>
+          </button>
+          <button type="button" aria-pressed="true" class="year-month neu-dark p-gutter-md rounded-md bg-light-primary text-light-on-primary text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-primary">Des</span>
+            <span class="font-label text-label-sm text-light-on-primary/80 tabular-nums">12 tugas</span>
+          </button>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Blue Theme Liquid Glass Floating Action Button (FAB) -->
+    <a href="../note-college-add-options/NoteCollegeAddOptions.html" aria-label="Tambah Pengingat Tugas" class="glass-fab-blue fixed bottom-24 right-[max(20px,calc(50%-175px))] z-30 w-14 h-14 rounded-full bg-light-secondary/80 text-light-on-primary grid place-items-center transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-headline-lg-mobile" aria-hidden="true">add</span>
+    </a>
+
+    <!-- Wider Floating Glassmorphism Bottom Navigation Dock with Sliding Indicator -->
+    <nav aria-label="Navigasi Note College" data-active-tab="2" class="glass-dock fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-16px)] max-w-[374px] z-30 rounded-full p-1.5">
+      <div class="relative grid grid-cols-3 h-14 items-center">
+        <span id="nav-slide-pill" aria-hidden="true" class="glass-fab-blue absolute inset-y-0 left-0 w-1/3 rounded-full transition-transform duration-300 ease-out pointer-events-none" style="transform: translateX(200%);"></span>
+        <a href="../note-college-home/NoteCollegeHome.html" data-tab-index="0" class="nav-tab-link relative z-10 flex flex-col items-center justify-center gap-0.5 h-full rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-200">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span>
+        </a>
+        <a href="../note-college-notes/NoteCollegeNotes.html" data-tab-index="1" class="nav-tab-link relative z-10 flex flex-col items-center justify-center gap-0.5 h-full rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-200">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">description</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Tugas</span>
+        </a>
+        <a href="../note-college-today/NoteCollegeToday.html" data-tab-index="2" aria-current="page" class="nav-tab-link relative z-10 flex flex-col items-center justify-center gap-0.5 h-full rounded-full text-light-on-primary transition-colors duration-200">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">calendar_today</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Jadwal</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const nav = document.querySelector('nav[data-active-tab]');
+      const pill = document.getElementById('nav-slide-pill');
+      const links = document.querySelectorAll('.nav-tab-link');
+      if (nav && pill) {
+        const activeIdx = Number(nav.getAttribute('data-active-tab') || 0);
+        try {
+          const prevIdx = sessionStorage.getItem('nc_prev_tab');
+          if (prevIdx !== null && Number(prevIdx) !== activeIdx) {
+            pill.style.transition = 'none';
+            pill.style.transform = 'translateX(' + (Number(prevIdx) * 100) + '%)';
+            requestAnimationFrame(() => {
+              requestAnimationFrame(() => {
+                pill.style.transition = '';
+                pill.style.transform = 'translateX(' + (activeIdx * 100) + '%)';
+              });
+            });
+          }
+          sessionStorage.setItem('nc_prev_tab', String(activeIdx));
+        } catch (e) {}
+        links.forEach((link) => {
+          link.addEventListener('click', (e) => {
+            const targetIdx = Number(link.getAttribute('data-tab-index') || 0);
+            const href = link.getAttribute('href');
+            if (!href || targetIdx === activeIdx) return;
+            e.preventDefault();
+            try { sessionStorage.setItem('nc_prev_tab', String(activeIdx)); } catch (err) {}
+            pill.style.transform = 'translateX(' + (targetIdx * 100) + '%)';
+            links.forEach((l) => {
+              const isTarget = l === link;
+              l.classList.toggle('text-light-on-primary', isTarget);
+              l.classList.toggle('text-light-on-surface-variant', !isTarget);
+            });
+            setTimeout(() => { window.location.href = href; }, 220);
+          });
+        });
+      }
+    })();
+  </script>
+
+  <script>
+    (function () {
+      const viewTabs = document.querySelectorAll('.view-tab');
+      const viewPanels = {
+        year: document.getElementById('view-year'),
+        month: document.getElementById('view-month'),
+        week: document.getElementById('view-week'),
+        day: document.getElementById('view-day'),
+      };
+
+      viewTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-view');
+          viewTabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-pressed', String(active));
+            t.classList.toggle('bg-light-primary', active);
+            t.classList.toggle('text-light-on-primary', active);
+            t.classList.toggle('neu-dark', active);
+            t.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          Object.keys(viewPanels).forEach((key) => {
+            const panel = viewPanels[key];
+            if (!panel) return;
+            if (key === target) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      const monthDays = document.querySelectorAll('.month-day');
+      monthDays.forEach((dayBtn) => {
+        dayBtn.addEventListener('click', () => {
+          monthDays.forEach((d) => {
+            const active = d === dayBtn;
+            d.setAttribute('aria-pressed', String(active));
+            d.classList.toggle('bg-light-primary', active);
+            d.classList.toggle('text-light-on-primary', active);
+            d.classList.toggle('neu-dark', active);
+            if (!active) {
+              d.classList.add('text-light-on-surface');
+            }
+          });
+        });
+      });
+
+      const chk = document.getElementById('lab-check-btn');
+      if (chk) {
+        chk.addEventListener('click', () => {
+          const pressed = chk.getAttribute('aria-pressed') === 'true';
+          const next = !pressed;
+          chk.setAttribute('aria-pressed', String(next));
+          chk.classList.toggle('bg-light-surface', next);
+          chk.classList.toggle('text-light-on-surface', next);
+          chk.classList.toggle('bg-light-on-primary/20', !next);
+          chk.classList.toggle('text-light-on-primary', !next);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

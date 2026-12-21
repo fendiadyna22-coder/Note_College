@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Note College — New Note</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="53efbc3d4c20839a===../../design-systems/note-college/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#2B2F3A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F232C',
+        'light-on-primary-container': '#E5E7EB',
+        'light-secondary': '#3B5998',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDE5F4',
+        'light-on-secondary-container': '#23272F',
+        'light-background': '#DCE2EC',
+        'light-on-background': '#23272F',
+        'light-surface': '#E6EBF2',
+        'light-surface-container-lowest': '#E6EBF2',
+        'light-surface-container-low': '#EDF1F7',
+        'light-surface-container': '#D8DFE9',
+        'light-on-surface': '#23272F',
+        'light-on-surface-variant': '#555C68',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D8E3',
+        'dark-primary': '#F2F3F6',
+        'dark-on-primary': '#17191F',
+        'dark-primary-container': '#2F323A',
+        'dark-on-primary-container': '#F2F3F6',
+        'dark-secondary': '#93B4FF',
+        'dark-on-secondary': '#0E1015',
+        'dark-secondary-container': '#222735',
+        'dark-on-secondary-container': '#F2F3F6',
+        'dark-background': '#0E1015',
+        'dark-on-background': '#F2F3F6',
+        'dark-surface': '#17191F',
+        'dark-surface-container-lowest': '#17191F',
+        'dark-surface-container-low': '#222735',
+        'dark-surface-container': '#2F323A',
+        'dark-on-surface': '#F2F3F6',
+        'dark-on-surface-variant': '#A0A6B2',
+        'dark-outline': '#8B909B',
+        'dark-outline-variant': '#2A2D36',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '20px',
+        'md': '24px',
+        'lg': '30px',
+        'xl': '40px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-lg-mobile': ['21px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['17px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .soft-shadow { box-shadow: 7px 7px 14px #C5CCD6, -7px -7px 14px #FFFFFF; }
+    .btn-shadow { box-shadow: 7px 7px 14px #C0C7D2, -6px -6px 12px #FFFFFF; }
+    .neu-raised { background: #E6EBF2; box-shadow: 7px 7px 14px #C5CCD6, -7px -7px 14px #FFFFFF; }
+    .neu-raised-sm { background: #E6EBF2; box-shadow: 4px 4px 8px #C5CCD6, -4px -4px 8px #FFFFFF; }
+    .neu-inset { background: #E1E7F0; box-shadow: inset 4px 4px 8px #C5CCD6, inset -4px -4px 8px #FFFFFF; }
+    .neu-dark { box-shadow: 7px 7px 14px #C0C7D2, -6px -6px 12px #FFFFFF; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-28">
+
+    <!-- Android Material 3 Top App Bar: Note College -->
+    <header class="px-page-margin pt-10 pb-gutter-sm flex items-start justify-between">
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../note-college-home/NoteCollegeHome.html" aria-label="Kembali ke Beranda" class="neu-raised-sm w-8 h-8 rounded-full grid place-items-center text-light-on-surface">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Note College</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Pengingat Baru</h1>
+      </div>
+      <a href="../note-college-account/NoteCollegeAccount.html" class="neu-raised-sm w-10 h-10 rounded-full flex items-center justify-center text-light-on-secondary-container font-label text-label-md" aria-label="Buka Akun dan Google Drive">
+        MA
+      </a>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="note-title" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nama tugas</label>
+        <input id="note-title" type="text" placeholder="mis. Kumpul Laporan Praktikum" class="neu-inset w-full px-gutter-lg py-gutter-md rounded border-0 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="note-course" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Mata kuliah</label>
+        <input id="note-course" type="text" placeholder="mis. CS 204 · Algoritma" class="neu-inset w-full px-gutter-lg py-gutter-md rounded border-0 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Prioritas tugas</span>
+        <div class="neu-inset grid grid-cols-2 gap-1.5 p-1.5 rounded-full" role="group" aria-label="Pilih prioritas tugas">
+          <button type="button" data-priority="normal" aria-pressed="true" class="priority-btn neu-dark py-2 rounded-full font-label text-label-sm bg-light-primary text-light-on-primary flex items-center justify-center gap-1.5 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">task_alt</span>
+            <span>Biasa (Normal)</span>
+          </button>
+          <button type="button" data-priority="important" aria-pressed="false" class="priority-btn py-2 rounded-full font-label text-label-sm text-light-on-surface-variant flex items-center justify-center gap-1.5 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+            <span>Tugas Penting</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Tanggal pengingat</span>
+          <span id="selected-date-pill" class="neu-raised-sm px-2.5 py-1 rounded-sm font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">18 Des 2026</span>
+        </div>
+        <div class="neu-raised rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+          <!-- Filter Pewarna Tanggalan (Tandai Hari Penting / Biasa) -->
+          <div class="flex flex-col gap-2 pb-2 border-b border-light-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tandai warna tanggal</span>
+              <span id="cal-color-label" class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Biasa · Biru Hitam</span>
+            </div>
+            <div class="flex items-center justify-between gap-1.5" role="group" aria-label="Pilih warna penanda tanggal">
+              <button type="button" data-cal-color="none" data-color-name="Tanpa Warna (Hari Biasa)" aria-label="Tanpa warna" aria-pressed="false" class="cal-color-btn px-2.5 py-1 rounded-full neu-inset font-label text-label-sm text-light-on-surface-variant">
+                Tanpa
+              </button>
+              <div class="flex items-center gap-2">
+                <button type="button" data-cal-color="#2B2F3A" data-color-name="Biasa · Biru Hitam" aria-label="Warna Biru Hitam (Biasa)" aria-pressed="true" class="cal-color-btn w-6 h-6 rounded-full ring-2 ring-offset-2 ring-light-primary" style="background-color: #2B2F3A;"></button>
+                <button type="button" data-cal-color="#3B5998" data-color-name="Kuliah · Biru" aria-label="Warna Biru (Kuliah)" aria-pressed="false" class="cal-color-btn w-6 h-6 rounded-full" style="background-color: #3B5998;"></button>
+                <button type="button" data-cal-color="#B91C1C" data-color-name="Hari Penting · Merah" aria-label="Warna Merah (Hari Penting)" aria-pressed="false" class="cal-color-btn w-6 h-6 rounded-full" style="background-color: #B91C1C;"></button>
+                <button type="button" data-cal-color="#15803D" data-color-name="Ringan · Hijau" aria-label="Warna Hijau (Ringan)" aria-pressed="false" class="cal-color-btn w-6 h-6 rounded-full" style="background-color: #15803D;"></button>
+                <button type="button" data-cal-color="#6D28D9" data-color-name="Ujian · Ungu" aria-label="Warna Ungu (Ujian)" aria-pressed="false" class="cal-color-btn w-6 h-6 rounded-full" style="background-color: #6D28D9;"></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <button id="cal-prev-btn" type="button" aria-label="Bulan sebelumnya" class="neu-raised-sm w-8 h-8 rounded-full grid place-items-center text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+            </button>
+            <span id="cal-month-label" class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Desember 2026</span>
+            <button id="cal-next-btn" type="button" aria-label="Bulan berikutnya" class="neu-raised-sm w-8 h-8 rounded-full grid place-items-center text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+          <div class="grid grid-cols-7 gap-1 text-center font-label text-label-sm text-light-on-surface-variant">
+            <span>Sen</span>
+            <span>Sel</span>
+            <span>Rab</span>
+            <span>Kam</span>
+            <span>Jum</span>
+            <span>Sab</span>
+            <span>Min</span>
+          </div>
+          <div id="cal-days-grid" class="grid grid-cols-7 gap-1 text-center font-label text-label-sm tabular-nums">
+            <span class="py-1.5 text-light-on-surface-variant bg-light-surface-container/50 rounded-sm">30</span>
+            <button type="button" data-day="1" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">1</button>
+            <button type="button" data-day="2" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">2</button>
+            <button type="button" data-day="3" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">3</button>
+            <button type="button" data-day="4" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">4</button>
+            <button type="button" data-day="5" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">5</button>
+            <button type="button" data-day="6" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">6</button>
+            <button type="button" data-day="7" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">7</button>
+            <button type="button" data-day="8" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">8</button>
+            <button type="button" data-day="9" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">9</button>
+            <button type="button" data-day="10" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">10</button>
+            <button type="button" data-day="11" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">11</button>
+            <button type="button" data-day="12" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">12</button>
+            <button type="button" data-day="13" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">13</button>
+            <button type="button" data-day="14" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">14</button>
+            <button type="button" data-day="15" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">15</button>
+            <button type="button" data-day="16" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">16</button>
+            <button type="button" data-day="17" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">17</button>
+            <button type="button" data-day="18" aria-pressed="true" class="cal-day py-1.5 rounded-sm bg-light-primary text-light-on-primary">18</button>
+            <button type="button" data-day="19" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">19</button>
+            <button type="button" data-day="20" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">20</button>
+            <button type="button" data-day="21" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">21</button>
+            <button type="button" data-day="22" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">22</button>
+            <button type="button" data-day="23" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">23</button>
+            <button type="button" data-day="24" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">24</button>
+            <button type="button" data-day="25" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">25</button>
+            <button type="button" data-day="26" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">26</button>
+            <button type="button" data-day="27" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">27</button>
+            <button type="button" data-day="28" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">28</button>
+            <button type="button" data-day="29" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">29</button>
+            <button type="button" data-day="30" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">30</button>
+            <button type="button" data-day="31" class="cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container">31</button>
+            <span class="py-1.5 text-light-on-surface-variant bg-light-surface-container/50 rounded-sm">1</span>
+            <span class="py-1.5 text-light-on-surface-variant bg-light-surface-container/50 rounded-sm">2</span>
+            <span class="py-1.5 text-light-on-surface-variant bg-light-surface-container/50 rounded-sm">3</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Waktu pengingat (Jam &amp; Menit)</span>
+        <div class="grid grid-cols-[1fr_auto_1fr_auto] items-center gap-gutter-sm">
+          <label class="neu-inset rounded px-gutter-md py-gutter-sm flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Jam</span>
+            <select id="note-hour" aria-label="Pilih jam" class="border-0 bg-transparent p-0 font-headline text-headline-md text-light-on-surface tabular-nums focus:ring-0">
+              <option value="06">06</option>
+              <option value="07">07</option>
+              <option value="08">08</option>
+              <option value="09">09</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+              <option value="12">12</option>
+              <option value="13">13</option>
+              <option value="14" selected>14</option>
+              <option value="15">15</option>
+              <option value="16">16</option>
+              <option value="17">17</option>
+              <option value="18">18</option>
+              <option value="19">19</option>
+              <option value="20">20</option>
+              <option value="21">21</option>
+              <option value="22">22</option>
+              <option value="23">23</option>
+              <option value="00">00</option>
+            </select>
+          </label>
+          <span class="font-headline text-headline-lg-mobile text-light-on-surface" aria-hidden="true">:</span>
+          <label class="neu-inset rounded px-gutter-md py-gutter-sm flex flex-col gap-0.5">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Menit</span>
+            <select id="note-minute" aria-label="Pilih menit" class="border-0 bg-transparent p-0 font-headline text-headline-md text-light-on-surface tabular-nums focus:ring-0">
+              <option value="00" selected>00</option>
+              <option value="05">05</option>
+              <option value="10">10</option>
+              <option value="15">15</option>
+              <option value="20">20</option>
+              <option value="25">25</option>
+              <option value="30">30</option>
+              <option value="35">35</option>
+              <option value="40">40</option>
+              <option value="45">45</option>
+              <option value="50">50</option>
+              <option value="55">55</option>
+            </select>
+          </label>
+          <span class="neu-raised-sm px-gutter-md py-gutter-md rounded font-label text-label-md text-light-secondary" data-design-text-token="label-md">WIB</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <label for="note-body" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Catatan tambahan</label>
+        <textarea id="note-body" rows="3" placeholder="Tulis detail tugas atau link pengumpulan..." class="neu-inset w-full px-gutter-lg py-gutter-md rounded border-0 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0"></textarea>
+      </div>
+
+      <button id="save-note-btn" type="button" class="neu-dark w-full py-gutter-lg rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Simpan</span>
+      </button>
+
+      <p id="save-feedback" class="font-body text-body-md text-light-secondary min-h-[20px]" data-design-text-token="body-md"></p>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const monthNames = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+      const monthShort = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+      let viewYear = 2026;
+      let viewMonth = 11;
+      let selectedYear = 2026;
+      let selectedMonth = 11;
+      let selectedDay = 18;
+      let selectedPriority = 'normal';
+      let selectedCalColor = '#2B2F3A';
+      let selectedColorName = 'Biasa · Biru Hitam';
+
+      const calMonthLabel = document.getElementById('cal-month-label');
+      const calGrid = document.getElementById('cal-days-grid');
+      const selectedDatePill = document.getElementById('selected-date-pill');
+      const calColorLabel = document.getElementById('cal-color-label');
+      const prevBtn = document.getElementById('cal-prev-btn');
+      const nextBtn = document.getElementById('cal-next-btn');
+      const priorityBtns = document.querySelectorAll('.priority-btn');
+      const colorBtns = document.querySelectorAll('.cal-color-btn');
+
+      function setColorSelection(colorVal) {
+        const target = Array.from(colorBtns).find((b) => b.getAttribute('data-cal-color') === colorVal);
+        if (!target) return;
+        selectedCalColor = colorVal;
+        selectedColorName = target.getAttribute('data-color-name') || 'Biasa · Biru Hitam';
+        if (calColorLabel) calColorLabel.textContent = selectedColorName;
+        colorBtns.forEach((b) => {
+          const active = b === target;
+          b.setAttribute('aria-pressed', String(active));
+          b.classList.toggle('ring-2', active);
+          b.classList.toggle('ring-offset-2', active);
+          b.classList.toggle('ring-light-primary', active);
+        });
+        renderCalendar();
+      }
+
+      priorityBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedPriority = btn.getAttribute('data-priority') || 'normal';
+          priorityBtns.forEach((b) => {
+            const active = b === btn;
+            b.setAttribute('aria-pressed', String(active));
+            b.classList.toggle('neu-dark', active);
+            b.classList.toggle('bg-light-primary', active);
+            b.classList.toggle('text-light-on-primary', active);
+            b.classList.toggle('text-light-on-surface-variant', !active);
+          });
+          if (selectedPriority === 'important') {
+            setColorSelection('#B91C1C');
+          } else if (selectedCalColor === '#B91C1C') {
+            setColorSelection('#2B2F3A');
+          }
+        });
+      });
+
+      colorBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          setColorSelection(btn.getAttribute('data-cal-color') || '#2B2F3A');
+        });
+      });
+
+      function updateDatePill() {
+        if (selectedDatePill) {
+          selectedDatePill.textContent = selectedDay + ' ' + monthShort[selectedMonth] + ' ' + selectedYear;
+        }
+      }
+
+      function renderCalendar() {
+        if (!calGrid || !calMonthLabel) return;
+        calMonthLabel.textContent = monthNames[viewMonth] + ' ' + viewYear;
+        const firstDayJs = new Date(viewYear, viewMonth, 1).getDay();
+        const leadEmpty = (firstDayJs + 6) % 7;
+        const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+        const prevMonthDays = new Date(viewYear, viewMonth, 0).getDate();
+        const totalCells = Math.ceil((leadEmpty + daysInMonth) / 7) * 7;
+
+        calGrid.innerHTML = '';
+        for (let i = 0; i < totalCells; i++) {
+          if (i < leadEmpty) {
+            const sp = document.createElement('span');
+            sp.className = 'py-1.5 text-light-on-surface-variant bg-light-surface-container/50 rounded-sm';
+            sp.textContent = String(prevMonthDays - leadEmpty + 1 + i);
+            calGrid.appendChild(sp);
+          } else if (i < leadEmpty + daysInMonth) {
+            const d = i - leadEmpty + 1;
+            const isSelected = viewYear === selectedYear && viewMonth === selectedMonth && d === selectedDay;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.setAttribute('data-day', String(d));
+            btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            if (isSelected && selectedCalColor === 'none') {
+              btn.className = 'cal-day py-1.5 rounded-sm border-2 border-light-primary text-light-on-surface';
+            } else if (isSelected) {
+              btn.className = 'cal-day py-1.5 rounded-sm text-light-on-primary';
+              btn.style.backgroundColor = selectedCalColor;
+            } else {
+              btn.className = 'cal-day py-1.5 rounded-sm text-light-on-surface hover:bg-light-surface-container';
+            }
+            btn.textContent = String(d);
+            btn.addEventListener('click', () => {
+              selectedYear = viewYear;
+              selectedMonth = viewMonth;
+              selectedDay = d;
+              updateDatePill();
+              renderCalendar();
+            });
+            calGrid.appendChild(btn);
+          } else {
+            const sp = document.createElement('span');
+            sp.className = 'py-1.5 text-light-on-surface-variant bg-light-surface-container/50 rounded-sm';
+            sp.textContent = String(i - (leadEmpty + daysInMonth) + 1);
+            calGrid.appendChild(sp);
+          }
+        }
+      }
+
+      if (calGrid) {
+        calGrid.querySelectorAll('.cal-day').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const d = Number(btn.getAttribute('data-day'));
+            selectedYear = viewYear;
+            selectedMonth = viewMonth;
+            selectedDay = d;
+            updateDatePill();
+            renderCalendar();
+          });
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          viewMonth -= 1;
+          if (viewMonth < 0) {
+            viewMonth = 11;
+            viewYear -= 1;
+          }
+          renderCalendar();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          viewMonth += 1;
+          if (viewMonth > 11) {
+            viewMonth = 0;
+            viewYear += 1;
+          }
+          renderCalendar();
+        });
+      }
+
+      const saveBtn = document.getElementById('save-note-btn');
+      const titleInput = document.getElementById('note-title');
+      const courseInput = document.getElementById('note-course');
+      const hourSelect = document.getElementById('note-hour');
+      const minuteSelect = document.getElementById('note-minute');
+      const bodyInput = document.getElementById('note-body');
+      const feedback = document.getElementById('save-feedback');
+      if (saveBtn) {
+        saveBtn.addEventListener('click', () => {
+          const val = titleInput.value.trim();
+          if (!val) {
+            feedback.textContent = 'Masukkan nama tugas terlebih dahulu.';
+            return;
+          }
+          const courseName = (courseInput && courseInput.value.trim()) || 'Kuliah';
+          const dateText = selectedDay + ' ' + monthShort[selectedMonth] + ' ' + selectedYear;
+          const hh = hourSelect ? hourSelect.value : '14';
+          const mm = minuteSelect ? minuteSelect.value : '00';
+          const timeText = hh + ':' + mm + ' WIB';
+          const priorityLabel = selectedPriority === 'important' ? 'Penting' : 'Biasa';
+          try {
+            localStorage.setItem('nc_last_reminder', JSON.stringify({
+              title: val,
+              course: courseName,
+              priority: selectedPriority,
+              color: selectedCalColor,
+              date: dateText,
+              time: timeText
+            }));
+          } catch (e) {}
+          feedback.textContent = 'Pengingat "' + val + '" [' + priorityLabel + ' · ' + selectedColorName + '] (' + courseName + ' · ' + dateText + ', ' + timeText + ') tersimpan lokal & siap disinkronkan.';
+          titleInput.value = '';
+          if (courseInput) courseInput.value = '';
+          if (bodyInput) bodyInput.value = '';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

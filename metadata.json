@@ -1,0 +1,6 @@
+{
+  "name": "Note College",
+  "description": "Pengingat waktu tugas kuliah, jadwal harian hingga tahunan, dan catatan akademik siap offline dengan dukungan sinkronisasi Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
